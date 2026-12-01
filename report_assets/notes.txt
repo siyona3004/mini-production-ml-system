@@ -1,0 +1,6 @@
+Dropped 1081 exact duplicate rows
+train rows=171,446  frauds= 342  rate=0.1995%  time=[0.0h, 33.6h]
+val   rows= 59,374  frauds=  61  rate=0.1027%  time=[33.6h, 40.8h]
+test  rows= 52,906  frauds=  70  rate=0.1323%  time=[40.8h, 48.0h]
+Leakage audit passed: strictly increasing time windows, no shared rows
+

@@ -1,0 +1,22 @@
+{
+  "1.0": {
+    "val_pr_auc": 0.7948197107011755,
+    "best_iteration": 134
+  },
+  "5.0": {
+    "val_pr_auc": 0.7968731345102655,
+    "best_iteration": 195
+  },
+  "20.0": {
+    "val_pr_auc": 0.785339448351703,
+    "best_iteration": 181
+  },
+  "100.0": {
+    "val_pr_auc": 0.7593907036283454,
+    "best_iteration": 127
+  },
+  "500.3": {
+    "val_pr_auc": 0.7675333932859013,
+    "best_iteration": 1295
+  }
+}
