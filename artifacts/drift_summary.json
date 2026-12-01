@@ -1,0 +1,23 @@
+{
+  "validation": {
+    "n_alert": 14,
+    "n_warn": 3,
+    "max_feature_psi": 1.3851667374481398,
+    "score_psi": 0.010443054254777005,
+    "fraud_rate": 0.0010273857243911476
+  },
+  "test": {
+    "n_alert": 17,
+    "n_warn": 2,
+    "max_feature_psi": 1.4403839296259007,
+    "score_psi": 0.00478024840554709,
+    "fraud_rate": 0.0013231013495633766
+  },
+  "simulated_shift": {
+    "n_alert": 18,
+    "n_warn": 2,
+    "max_feature_psi": 2.1745529342776377,
+    "score_psi": 0.18497494385779278,
+    "fraud_rate": 0.0013231013495633766
+  }
+}

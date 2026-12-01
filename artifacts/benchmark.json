@@ -1,0 +1,21 @@
+{
+  "n_requests": 500,
+  "sequential": {
+    "p50_ms": 20.64,
+    "p95_ms": 24.63,
+    "p99_ms": 27.76,
+    "requests_per_sec": 48.3
+  },
+  "concurrent": {
+    "workers": 8,
+    "p50_ms": 163.78,
+    "p95_ms": 233.89,
+    "p99_ms": 266.24,
+    "requests_per_sec": 39.8,
+    "error_rate": 0.0
+  },
+  "batch": {
+    "records": 52906,
+    "records_per_sec": 249171
+  }
+}
