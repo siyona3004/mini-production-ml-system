@@ -2,7 +2,7 @@
 
 End-to-end fraud scoring system: leak-free temporal split, baseline vs LightGBM, FastAPI service with schema validation and fallback, latency/throughput benchmark, and drift monitoring.
 
-Repo: <your GitHub URL>
+Repo: (https://github.com/siyona3004/mini-production-ml-system)
 
 ## Results (test set, temporal split)
 
