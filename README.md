@@ -45,6 +45,14 @@ Invoke-RestMethod -Uri http://127.0.0.1:8000/predict -Method Post -ContentType "
 
 Interactive docs: http://127.0.0.1:8000/docs
 
+## Batch scoring
+
+```powershell
+python -m serving.predict_batch --input data/sample_batch.csv --output outputs/scored.csv
+```
+Output columns: transaction_id, fraud_probability, is_fraud, model_used, status (ok or rejected).
+Rows that fail the same validation rules as the API are written as rejected instead of stopping the run.
+
 ## Structure
 
 ```
@@ -66,3 +74,4 @@ artifacts/             serialized models, preprocessor, metrics, reference sampl
 - Class imbalance handled by class-weighted loss and a validation-tuned threshold (no oversampling).
 - Fallback: LightGBM, then logistic regression, then HTTP 503 with a manual-review message.
 - Benchmark machine: Lenovo laptop, Windows, Python 3.14, single uvicorn worker.
+
